@@ -1,5 +1,5 @@
 from agents.google_flights_agent import GoogleFlightsAgent
-from agents.american_airlines_agent import AmericanAirlinesAwardAgent
+from agents.american_airlines_agent import AmericanAirlinesAgent
 from agents.analysis_agent import FlightAnalysisAgent
 import concurrent.futures
 import time
@@ -10,7 +10,7 @@ class FlightController:
         # Multiple specialized agents
         self.search_agents = [
             GoogleFlightsAgent(),
-            AmericanAirlinesAwardAgent(),
+            AmericanAirlinesAgent(),
         ]
 
         # Analysis agent to compare results
